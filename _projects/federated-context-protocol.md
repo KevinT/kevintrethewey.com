@@ -18,28 +18,28 @@ links:
 
 You're many things at once - an employee, a parent, a mentor, a friend - and each of those contexts needs its own way of thinking and its own boundary. Pour everything into one shared place and it leaks: your employer shouldn't see your private journal, your friends shouldn't sit inside your family's logistics. But you still want an intelligent system that can reason over as much of your context as possible.
 
-[FCP][github-fcp] resolves that with a simple structural rule:
+[FCP][github-fcp] handles this with a few structural rules:
 
 - **Knowledge lives in version-controlled repos.** Sharing happens at the repo boundary - many small repos, each scoped to exactly one audience.
-- **Reasoning happens at the workspace boundary.** An agent mounts several repos at once and reasons over their union, with nothing leaking between audiences.
+- **Reasoning happens at the workspace boundary.** An agent mounts several repos at once and reasons over their union, without content leaking between audiences.
 - **The shape is hub-and-spoke.** A private *root* you never share, collaborative *domain* repos for each long-running context, and *constituent* repos beneath them - some yours, some shared.
 - **Crossing is one-way and deliberate.** Context only ever crosses a boundary as a published projection, never by reference.
 - **Every part carries provenance.** A curation marker says whether it's actively stewarded, a proxy, inferred, or unowned.
 
-The boundary is only half the job - what lives inside each context unit is meant to be an ontology map, not a data dump: the mental models, relationships and skills needed to reason about that context, each with its own curation marker. FCP is deliberately silent on how the raw ingestion, entity extraction, or answer synthesis happens underneath that map; it's a substrate for boundaries and provenance, not a brain.
+Inside each context unit, the content is meant to be an ontology map rather than raw data: the mental models, relationships and skills needed to reason about that context, each with its own curation marker. FCP deliberately says nothing about how raw ingestion, entity extraction or answer synthesis happen underneath that map. It covers boundaries and provenance, and leaves the knowledge processing to other tools.
 
-That's intentional, and it's meant to be complementary to, not competing with, tools like [GBrain][gbrain], which build a self-wiring knowledge graph and do synthesis and gap analysis over a body of ingested data:
+That makes it complementary to tools like [GBrain][gbrain], which build a self-wiring knowledge graph and do synthesis and gap analysis over a body of ingested data:
 
 - **GBrain is a natural fit *inside* a single FCP context unit** - doing the ingestion, entity extraction and graph-building it's good at.
-- **FCP does the thing GBrain's shared-brain-scoped-by-login model doesn't attempt** - keeping reasoning genuinely isolated per audience, as separate context units, rather than access-controlled rows inside one shared store.
+- **FCP handles what GBrain's model of one shared brain scoped by login doesn't attempt** - keeping reasoning isolated per audience, as separate context units, rather than as access-controlled rows inside one shared store.
 
-Each patches a hole the other leaves open.
+The same problem exists inside a single organisation. Every person in it sits inside their own set of trust boundaries: what a manager can see isn't what a peer can see, what one team shares with another isn't what either shares with a client, and no two people's boundaries line up the same way. Any system that doesn't treat that as a first-level design constraint - one that, for example, requires everyone to pour their context or prompts into one central store to get value from it - is solving the wrong problem, and the people whose trust it depends on will work around it or stop using it.
 
-This isn't only a personal-life problem - it's just as true inside a single organisation. Every person in it sits inside their own set of trust boundaries: what a manager can see isn't what a peer can see, what one team shares with another isn't what either shares with a client, and no two people's boundaries line up the same way. Any system that doesn't treat that as a first-level design constraint - one that, for example, requires everyone to pour their context or prompts into one central store to get value from it - is solving the wrong problem. It will get worked around, or quietly abandoned, by exactly the people whose trust it needed.
-
-I'm designing FCP after running into the limits of a single personal folder bolted onto an employer's context and data systems - which hard-coded one orientation and physically co-locates content that belongs to mismatched audiences. 
+I started designing FCP after running into the limits of a single personal folder bolted onto an employer's context and data systems, which hard-codes one orientation and physically co-locates content that belongs to different audiences.
 
 [v0.1 is out now][github-fcp], specified as a set of tool-agnostic principles plus a canonical implementation (git repos, event-sourced context streams, folded views) that adopters can implement however suits them, and versioned like any other protocol via semantic versioning and decision records.
+
+I've paused work on FCP for now. Its ideas shape how the context repos in my [personal intelligence system](/projects/personal-intelligence-system/) are split by audience.
 
 [github-fcp]: https://github.com/KevinT/federatedcontextprotocol
 [gbrain]: https://github.com/garrytan/gbrain
