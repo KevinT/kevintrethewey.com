@@ -5,34 +5,51 @@ description: >
 ---
 
 {% assign posts = site.posts %}
+{% assign tag_separator = site.data.strings.tag_separator | default:", " %}
 
-<article class="page" role="article">
+<article class="page writing-index" role="article">
   <header>
     <h1 class="page-title">{{ page.title }}</h1>
     {% include components/message.html text=page.description hide=page.hide_description %}
   </header>
-  {% if content contains "<!--more-->" %}
-    {{ content | split:"<!--more-->" | first }}
-    {% if content contains "<!--more-->" %}
-      <hr class="dingbat"/>
-    {% endif %}
-  {% else %}
-    {{ content }}
-  {% endif %}
 
-  {% assign no_link_title = page.no_link_title | default:site.hydejack.no_link_title %}
-  {% assign no_excerpt = page.no_excerpt | default:site.hydejack.no_excerpt %}
-  {% assign hide_image = page.hide_image | default:site.hydejack.hide_image %}
+  {{ content }}
 
-  <h2>Recent Posts</h2>
-  <ul class="related-posts">
-    {% for post in posts limit:3 %}
-      {% include components/post-list-item.html post=post %}
-    {% endfor %}
-  </ul>
-
-  <h2>All Posts</h2>
+  {% assign current_year = "" %}
   {% for post in posts %}
-    {% include components/post.html post=post no_link_title=no_link_title no_excerpt=no_excerpt hide_image=hide_image %}
+    {% assign year = post.date | date:"%Y" %}
+    {% if year != current_year %}
+      {% unless forloop.first %}</div>{% endunless %}
+      <h2 class="writing-year">{{ year }}</h2>
+      <div class="writing-list">
+      {% assign current_year = year %}
+    {% endif %}
+
+    {% assign thumb = post.image.path | default:post.image %}
+    {% unless thumb %}
+      {% assign parts = post.content | split:"/assets/img/blog/" %}
+      {% if parts.size > 1 %}
+        {% assign file = parts[1] | split:")" | first | split:'"' | first | split:" " | first %}
+        {% assign thumb = "/assets/img/blog/" | append:file %}
+      {% endif %}
+    {% endunless %}
+
+    <a class="writing-item no-hover no-mark-external" href="{{ post.url | relative_url }}">
+      <div class="writing-text">
+        <h3 class="writing-title">{{ post.title }}</h3>
+        <p class="writing-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date:"%d %b %Y" }}</time>
+          {% if post.tags.size > 0 %}<span class="writing-tags">&middot; {{ post.tags | join:tag_separator }}</span>{% endif %}
+        </p>
+        {% if post.description %}
+          <p class="writing-desc">{{ post.description | markdownify | strip_html | strip_newlines | truncate:220 }}</p>
+        {% endif %}
+      </div>
+      {% if thumb %}
+        <div class="writing-thumb"><img src="{{ thumb | relative_url }}" alt="" loading="lazy" data-ignore></div>
+      {% endif %}
+    </a>
+
+    {% if forloop.last %}</div>{% endif %}
   {% endfor %}
 </article>

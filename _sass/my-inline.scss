@@ -27,3 +27,79 @@
     display: none;
   }
 }
+
+// Writing index (_layouts/blog.html)
+.writing-year {
+  margin: 2.5rem 0 .25rem;
+  font-size: 1.2rem;
+  color: #767676;
+}
+
+.writing-list {
+  border-bottom: 1px solid #eee;
+}
+
+a.writing-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid #eee;
+  border-bottom: 0;
+  text-decoration: none;
+
+  &:hover .writing-title {
+    text-decoration: underline;
+  }
+}
+
+.writing-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.writing-title {
+  margin: 0 0 .25rem;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.writing-meta {
+  margin: 0 0 .35rem;
+  font-size: .78rem;
+  color: #767676;
+}
+
+.writing-tags {
+  @media (max-width: 30em) {
+    display: none;
+  }
+}
+
+.writing-desc {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+.writing-thumb {
+  flex: 0 0 9rem;
+
+  > img {
+    display: block;
+    width: 9rem;
+    height: 5.0625rem;
+    object-fit: cover;
+    border-radius: .25rem;
+  }
+
+  @media (max-width: 30em) {
+    flex-basis: 5.5rem;
+
+    > img {
+      width: 5.5rem;
+      height: 5.5rem;
+    }
+  }
+}
