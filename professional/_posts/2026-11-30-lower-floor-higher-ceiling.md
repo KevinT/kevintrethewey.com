@@ -8,6 +8,8 @@ description: >
   AI has widened what is possible in software, but the constraints on how fast organisations change have not moved much yet.
 ---
 
+![Conference slide quoting John McCarthy: "As soon as it works, no one calls it AI anymore"](/assets/img/blog/ai.jpg)
+
 I've been head-down building and using agent-driven capabilities for myself, my community and my employer. As a systems engineer, I'm at the forefront of how AI/agentic capabilities are changing our lives, and can perhaps see slightly further ahead than those who are not so directly involved. This is me trying to make a brief checkpoint summary of this journey, as a marker for me and a waypoint for other travellers...
 
 Without doubt, the spectrum of what is possible has widened and the number of solutions being shipped has exploded. Rather than replacing all the previous engineering effort and putting software engineers out of a job, the leverage is shifting to those with deep domain expertise - including in the domain of software engineering itself.
