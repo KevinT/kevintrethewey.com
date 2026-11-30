@@ -41,6 +41,13 @@
       <div class="sidebar-social">
         {% include components/social.html author=author %}
       </div>
+
+      {% assign contact_email = author.email | default:site.author.email %}
+      {% if contact_email %}
+        <p class="sidebar-contact">
+          <a href="mailto:{{ contact_email }}" class="no-mark-external">Contact me</a>
+        </p>
+      {% endif %}
     </div>
   </header>
 </hy-drawer>
