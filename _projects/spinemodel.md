@@ -1,6 +1,7 @@
 ---
 layout: project
 title: The Spine Model
+subject: organisations
 date: 21 Sep 2017
 screenshot:
   src: /assets/img/projects/spinemodel@0,25x.jpg

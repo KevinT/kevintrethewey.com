@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Chaos Canary
+subject: organisations
 date: 21 Sep 2017
 screenshot:
   src: /assets/img/projects/canary@0,25x.jpg

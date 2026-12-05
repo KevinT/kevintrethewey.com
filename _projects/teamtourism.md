@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Team Tourism
+subject: organisations
 date: 1 Jan 2017
 screenshot:
   src: /assets/img/projects/teamtourism@0,25x.jpg

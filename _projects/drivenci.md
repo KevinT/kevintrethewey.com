@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Drivenci Unconference
+subject: organisations
 date: 30 Jul 2017
 screenshot:
   src: /assets/img/projects/drivenci@0,25x.jpg

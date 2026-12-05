@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Pottery
+subject: outside-work
 date: 10 Jul 2020
 screenshot:
   src: /assets/img/projects/pottery@0,25x.jpg

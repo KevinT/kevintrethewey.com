@@ -23,6 +23,9 @@
   <h3 class="project-card-title">
     <a href="{{ project.url | relative_url }}" class="flip-title" property="mainEntityOfPage">{{ project.title }}</a>
   </h3>
+  {% if project.status %}
+    <p class="project-card-text fine"><strong>{{ project.status }}</strong></p>
+  {% endif %}
   {% if project.caption %}
     <p class="project-card-text fine" property="disambiguatingDescription">
       {{ project.caption | markdownify | replace:'<p>','' | replace:'</p>','' }}

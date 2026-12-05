@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Federated Context Protocol
+subject: agents
 date: 30 Jun 2026
 screenshot:
   src: /assets/img/projects/fcp@0,25x.jpg

@@ -1,6 +1,7 @@
 ---
 layout: project
 title: RavlGPT
+subject: agents
 date: 19 Sep 2025
 screenshot:
   src: /assets/img/projects/ravlgpt@0,25x.jpg

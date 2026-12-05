@@ -32,6 +32,8 @@ layout: base
         <time datetime="{{ project.end_date | date_to_xmlschema }}">{{ project.end_date | date:proj_format }}</time>
       {% endif %}
 
+      {% if project.status %}{{ separator }} <strong>{{ project.status }}</strong>{% endif %}
+
       <span class="fr">
         <span class="sr-only">{{ separator }} {{ site.data.strings.links | default:"Links" }}{{ site.data.strings.colon }}</span>
         {% for link in project.links %}

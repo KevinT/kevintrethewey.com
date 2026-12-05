@@ -1,6 +1,7 @@
 ---
 layout: project
 title: House Trethewey
+subject: outside-work
 date: 1 Sep 2025
 screenshot:
   src: /assets/img/projects/family-home@0,25x.jpg

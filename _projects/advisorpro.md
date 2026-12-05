@@ -1,6 +1,7 @@
 ---
 layout: project
 title: AdvisorPro
+subject: products
 date: 01 Jul 2020
 screenshot:
   src: /assets/img/projects/advisorpro@0,25x.jpg

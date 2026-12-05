@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Personal Intelligence System
+subject: agents
 date: 30 Nov 2026
 screenshot:
   src: /assets/img/projects/personal-intelligence-system@0,5x.jpg

@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Marine Reefing
+subject: outside-work
 date: 30 Jul 2019
 screenshot:
   src: /assets/img/projects/marinetank@0,25x.jpg
