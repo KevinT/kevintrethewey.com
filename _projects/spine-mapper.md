@@ -1,6 +1,8 @@
 ---
 layout: project
 title: Interactive Spine Mapper
+subject: organisations
+status: Being rebuilt
 date: 8 Sep 2025
 screenshot:
   src: /assets/img/projects/spine-mapper@0,25x.jpg
@@ -11,9 +13,6 @@ screenshot:
 caption: Interactive tool for applying the Spine Model framework to organizational challenges.
 description: >
   An interactive web application that guides users through applying the Spine Model (Needs > Values > Principles > Practices > Tools) to their specific organizational or personal challenges.
-links:
-  - title: Live Tool
-    url: https://spine.wetware.works/
 ---
 
 The Interactive Spine Mapper is a digital tool that makes the [Spine Model](/projects/spinemodel/) framework accessible and actionable for individuals and organizations. It provides a guided, interactive experience for working through the hierarchical structure of Needs, Values, Principles, Practices, and Tools.
@@ -39,3 +38,5 @@ The mapper provides:
 - **Templates**: Pre-built starting points for common organizational scenarios
 
 This tool complements the conceptual framework documented at [SpineModel.info](http://spinemodel.info) by providing a practical, hands-on way to apply the model to real situations.
+
+The first version was one of my early experiments in building with agents, hosted on Replit. I'm rebuilding it.
