@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Publishing guard for agents (Hermes, Claude Code, Codex). Kevin's own commits are not affected.
+#
+# Pushing master publishes the site, so an agent may only commit files it names explicitly:
+#   KT_COMMIT_FILES="path/one.md path/two.md" git commit -m "..."
+# The commit is refused if anything else is staged. This stops `git add -A` / `commit -a`
+# from sweeping Kevin's unpublished drafts and images into a commit.
+# Installed with: git config core.hooksPath .githooks
+
+if [ -z "${HERMES_AGENT}${CLAUDECODE}${CODEX_SANDBOX}${CODEX_HOME}" ]; then
+  exit 0
+fi
+
+staged=$(git diff --cached --name-only)
+if [ -z "${KT_COMMIT_FILES:-}" ]; then
+  echo "pre-commit: agent commit refused. Name the files: KT_COMMIT_FILES=\"a.md b.md\" git commit ..." >&2
+  echo "Staged:" >&2; echo "$staged" | sed 's/^/  /' >&2
+  exit 1
+fi
+
+bad=0
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  case " $KT_COMMIT_FILES " in
+    *" $f "*) ;;
+    *) echo "pre-commit: not in KT_COMMIT_FILES: $f" >&2; bad=1 ;;
+  esac
+done <<< "$staged"
+[ $bad -eq 0 ] || { echo "pre-commit: unstage those files (git restore --staged <file>) and commit again." >&2; exit 1; }
+exit 0

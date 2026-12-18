@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Publishing guard for agents (Hermes, Claude Code, Codex). Kevin's own pushes are not affected.
+#
+# Pushing master publishes kevintrethewey.com. An agent may push only after Kevin has said
+# "publish" for this exact change in the conversation, and must say so explicitly:
+#   KT_PUBLISH_APPROVED=1 git push
+# The hook prints every file the push changes so the agent can check the list first.
+# Installed with: git config core.hooksPath .githooks
+
+if [ -z "${HERMES_AGENT}${CLAUDECODE}${CODEX_SANDBOX}${CODEX_HOME}" ]; then
+  exit 0
+fi
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ -z "$local_sha" ] && continue
+  echo "pre-push: files changed by this push to $remote_ref:" >&2
+  if [ "$remote_sha" = "0000000000000000000000000000000000000000" ]; then
+    git show --name-status --format= "$local_sha" | sed 's/^/  /' >&2
+  else
+    git diff --name-status "$remote_sha" "$local_sha" | sed 's/^/  /' >&2
+  fi
+done
+
+if [ "${KT_PUBLISH_APPROVED:-}" != "1" ]; then
+  echo "pre-push: agent push refused. Pushing publishes the site; set KT_PUBLISH_APPROVED=1 only after Kevin approved this change." >&2
+  exit 1
+fi
+exit 0
