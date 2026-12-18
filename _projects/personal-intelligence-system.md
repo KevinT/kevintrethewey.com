@@ -42,5 +42,7 @@ Everything that runs can be rebuilt from its source repos and data, and the spec
 
 I wrote a little about what it has changed for me in [Lower floor, higher ceiling, same constraints](/blog/professional/2026-11-30-lower-floor-higher-ceiling/). This page is a marker for now; I'll write it up in more detail later.
 
+At work I've been building the company-level equivalent, the [Sand Context Map](/projects/sand-context-map/) - a shared map of how Sand works, which a personal system like this one can sit on top of.
+
 [gbrain]: https://github.com/garrytan/gbrain
 [hermes]: https://github.com/NousResearch/hermes-agent

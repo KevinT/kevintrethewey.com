@@ -25,3 +25,5 @@ The purpose built tool was evolved and production hardened in this very demandin
 In 2016, the client for which we evolved the tool made an open source cut of the codebase, which we took and spent considerable thought and effort making it a product that is friendly for any team to install and use, even if they aren't technically inclined.
 
 After Driven closed its doors the project was put on hold.
+
+The idea of capturing what a team knows about the things it depends on, and where to go when something needs attention, carries on in the [Sand Context Map](/projects/sand-context-map/).

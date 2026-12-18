@@ -42,5 +42,7 @@ I started designing FCP after running into the limits of a single personal folde
 
 I've paused work on FCP for now. Its ideas shape how the context repos in my [personal intelligence system](/projects/personal-intelligence-system/) are split by audience.
 
+At Sand, the [Sand Context Map](/projects/sand-context-map/) is the company layer of the same idea: one shared map that everyone's agents work from, which I think personal and team maps should sit on top of, each inside its own boundary.
+
 [github-fcp]: https://github.com/KevinT/federatedcontextprotocol
 [gbrain]: https://github.com/garrytan/gbrain
