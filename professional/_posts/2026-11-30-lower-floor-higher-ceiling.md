@@ -32,3 +32,5 @@ Because shipping faster can erode trust, for the first time I've been forced to 
 Going back to that explosion of creativity. The primary reason for that is my [personal intelligence system](/projects/personal-intelligence-system/) - my way of managing context, data and cognitive structures to turn ideas into (digital) reality. I've passed the point where I spend more time building it than using it. It has not only made me much more productive; the things I've built with it have become an indispensable part of my daily life.
 
 If this is useful to you, I might turn it into a series of posts on learnings, tips and suggestions from my journey that could help you avoid some of the common pitfalls I've encountered, and adopt some of the powerful capabilities I am building and using. If you want to compare notes or pick my brain in a more direct way, please let me know.
+
+*December 2026: I've since written about the first version of my personal intelligence system, why I threw it away, and what I built instead in [Pets or Generalists](/blog/professional/2026-12-20-pets-or-generalists/).*

@@ -10,7 +10,7 @@ description: >
 
 ![image](/assets/img/blog/pets-or-generalists.jpg)
 
-This started as a check-in call with a colleague that was supposed to be about org structure and hiring. Instead we spent the first fifteen minutes on the AI bubble, because he'd been listening to a podcast about it and I was in the middle of a week-long, heavily AI-assisted RFP response that I was finding  challenging to contribute to.
+This started as a check-in call with a colleague that was supposed to be about org structure and hiring. Instead we spent the first fifteen minutes on the AI bubble, because he'd been listening to a podcast about it and I was in the middle of a week-long, heavily AI-assisted RFP response that I was finding challenging to contribute to.
 
 There is no shortage of posts predicting where AI adoption ends up. I don't want to add another one. What I can add is what has actually happened to me over the last year or so of trying to use this stuff seriously - at work, and in building a system for myself at home - and what that experience says about the heaven and hell versions of the story.
 
@@ -27,6 +27,8 @@ I wrote about the general version of this in [When Symbols Become Cheap and Real
 The part my colleague put his finger on, which I had not quite articulated, was that we are now generating content faster than we can comprehend it. He was reading the AI-generated documents through an LLM because there was too much to read. So the intent goes in through a model and comes out through a model, and the humans on both ends have breadth but no depth. His question was whether, in three or four years, we will still be able to have a deep conversation about anything, or whether the process - the learning of how we got to an answer - will simply be gone.
 
 I think that is the right thing to be worried about. The constraint on an organisation was never how much knowledge it could generate. It was how much it could absorb and apply. Accelerating generation does not help with absorption. It may make it worse, because now there is too much going around and the system is saturated.
+
+I wrote about the constraints on organisations that AI hasn't moved yet in [Lower floor, higher ceiling, same constraints](/blog/professional/2026-11-30-lower-floor-higher-ceiling/).
 
 ## Hell
 
@@ -48,7 +50,7 @@ A couple of months ago I threw the whole thing away and started again.
 
 ## What I'm building instead
 
-The new/current version is oriented around **me**, not around the AI.
+The [new/current version](/projects/personal-intelligence-system/) is oriented around **me**, not around the AI.
 
 I wrote down my own cognitive architecture - the stack of layers I use to decide what matters, how I know things, how I categorise the world, and only then what tools and technology to apply. Every agent in the system is told to use that stack. The rule is literal: they use it or they get switched off.
 
@@ -68,7 +70,7 @@ The argument that people won't be able to get jobs is the one I keep hearing, an
 
 I think humans are intrinsically more valuable than that. Being a better father or mother. Bringing up the next generation well. Playing music. Making things. That capacity exists regardless of whether it fits in a job description. Doing these types of things can be the most valuable, rewarding and self-motivating things to do.
 
-So the heaven version, for me, is de-specialisation. Right now, most of us specialise narrowly in one category of tasks, perform that task for money, and try to be a whole human on the weekends. If the AI can do the specialising, I can be a generalist. I can try more things, and be more capable at each of them, because I have the specialist on call.
+So the heaven version, for me, is de-specialisation. Right now, most of us [specialise narrowly](/blog/professional/2025-03-21-1-functional-specialisation-cost/) in one category of tasks, perform that task for money, and try to be a whole human on the weekends. If the AI can do the specialising, I can be a generalist. I can try more things, and be more capable at each of them, because I have the specialist on call.
 
 This is what I am actually experiencing, in a small way. I spend a few evenings a week watching my son's goalkeeper training. Sometimes, in that time, via my phone, I have been building the software his coach runs his business on. Two years ago that would not have been a thing I could do in the margins of a week. Now it is. The AI is not going to replace the goalkeeper coach any time soon. It has let me solve a real problem for him that otherwise would have gone unsolved.
 

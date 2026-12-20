@@ -24,11 +24,11 @@ It grew to about 30,000 lines, and a lot of that code was there to work around t
 
 I used it for a few months in late 2025 and wrote many loops, including some in a work context, but never in a fully production system:
 
-- **Undesirable degredation.** Because code was regenerated after a failure, a loop rewrite might pass meet it's criteria but not as well as the previously passing loop.
+- **Undesirable degradation.** Because code was regenerated after a failure, a loop rewrite might meet its criteria but not as well as the previously passing loop.
 - **The model was marking its own homework.** It wrote the criteria from my intent, the number of criteria changed from run to run, and then it judged them. 
 - **A lot of the failures were the framework's own.** For example, generated code reaching for a library that wasn't on the allowed list.
 - **The loops wrote questions for me,** and most of them were never answered - the system wasn't able to help itself.
-- **It wrote lessons down and then ignored them.** Its own health check would find an execution learning after a failure and then ignore it in the next  code generation.
+- **It wrote lessons down and then ignored them.** Its own health check would find an execution learning after a failure and then ignore it in the next code generation.
 
 Many of these problems could simply go away if a loop was able to delegate some of the work to modern agentic capabilities, rather than use bare LLM calls only.  
 

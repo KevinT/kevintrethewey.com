@@ -40,7 +40,7 @@ At a high level it is made up of:
 
 Everything that runs can be rebuilt from its source repos and data, and the specifications for how it all fits together live in git alongside the code. I've found ways to use this system in both personal and work contexts whilst respecting the governance and privacy boundaries between and within them.
 
-I wrote a little about what it has changed for me in [Lower floor, higher ceiling, same constraints](/blog/professional/2026-11-30-lower-floor-higher-ceiling/). This page is a marker for now; I'll write it up in more detail later.
+I wrote a little about what it has changed for me in [Lower floor, higher ceiling, same constraints](/blog/professional/2026-11-30-lower-floor-higher-ceiling/), and about the first version I threw away in [Pets or Generalists](/blog/professional/2026-12-20-pets-or-generalists/). This page is a marker for now; I'll write it up in more detail later.
 
 At work I've been building the company-level equivalent, the [Sand Context Map](/projects/sand-context-map/) - a shared map of how Sand works, which a personal system like this one can sit on top of.
 

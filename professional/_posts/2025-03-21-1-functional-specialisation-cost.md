@@ -89,3 +89,5 @@ Key enablers:
 The key is understanding that agility isn't about doing things faster - it's about maintaining options whilst still moving rapidly and iteratively in a desired direction. Functional specialisation reduces options, which directly impacts our ability to adapt and respond to change.
 
 Remember: You can't predict a complex work system using metrics, but you can use metrics to learn how to change a system to be more predictable.
+
+*December 2026: I wrote about what AI might mean for specialisation at a personal level in [Pets or Generalists](/blog/professional/2026-12-20-pets-or-generalists/).*

@@ -96,3 +96,7 @@ The widening gap between them is where systems fail - or where durable advantage
 The task is not to resist [hyperreality](https://en.wikipedia.org/wiki/Hyperreality).
 
 It is to operate within it without forgetting the territory.
+
+---
+
+*December 2026: I wrote about running into this during an RFP in [Pets or Generalists](/blog/professional/2026-12-20-pets-or-generalists/).*
