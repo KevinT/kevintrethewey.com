@@ -2,6 +2,7 @@
 layout: projects
 title: Projects
 show_collection: projects
+recent: 3
 subjects:
   - id: agents
     title: Thinking with agents
