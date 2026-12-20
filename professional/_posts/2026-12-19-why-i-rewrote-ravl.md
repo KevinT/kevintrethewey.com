@@ -4,6 +4,8 @@ title: >
   Why I rewrote RAVL, and what I learned
 tags: [ai, agentic-ai, software-development]
 comments: true
+redirect_from:
+  - /blog/professional/2026-12-20-why-i-rewrote-ravl/
 description: >
   The first version of my agent loop library taught me a lot, but a lot of the functionality became available in general purpose agents, so I started again from scratch. These are the lessons I took with me.
 ---

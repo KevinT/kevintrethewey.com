@@ -39,7 +39,7 @@ The idea I'm currently building it around is that a loop breaks a big problem in
 
 This is the second version. The first, [RavlGPT][ravlgpt], grew to about 30,000 lines of framework code in 2025 and taught me a lot about what doesn't work. It also didn't make the most of what modern agents are now capable of.
 
-I started again from the foundational concepts in September 2026, porting none of the v1 code. I've written up [what I learned and why I rewrote it](/blog/professional/2026-12-20-why-i-rewrote-ravl/).
+I started again from the foundational concepts in September 2026, porting none of the v1 code. I've written up [what I learned and why I rewrote it](/blog/professional/2026-12-19-why-i-rewrote-ravl/).
 
 I first wrote about the underlying idea in [Agents, Paradigms and Strange Loops][agents-post].
 
