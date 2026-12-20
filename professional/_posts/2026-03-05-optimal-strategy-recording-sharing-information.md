@@ -134,6 +134,6 @@ But regardless of which axis is primary, **always ask: what should this link to 
 
 The next time you're setting up a new Notion workspace, choosing how to structure your Confluence, or designing the knowledge layer that your agent fleet will operate against - don't just ask "what is the primary organising axis here?" Ask the harder question: **how will information on this axis connect to the other two?**
 
-The tools don't matter nearly as much as the strategy behind how you use them (see [Spine Model](https://spine.wetware.works/)!). A Notion page with the right links is worth more than a perfectly categorised folder tree. A Slack thread that updates a truth record and references a concept is worth more than a thousand unlinked messages.
+The tools don't matter nearly as much as the strategy behind how you use them (see [Spine Model](/projects/spinemodel/)!). A Notion page with the right links is worth more than a perfectly categorised folder tree. A Slack thread that updates a truth record and references a concept is worth more than a thousand unlinked messages.
 
 Information architecture isn't glamorous work. But in a world where both humans and agents need to find, understand, and act on shared knowledge, the organisations that connect their knowledge across all three axes - time, truth, and ontology - will find that their information compounds rather than decays. And that might be the most leveraged investment you can make.

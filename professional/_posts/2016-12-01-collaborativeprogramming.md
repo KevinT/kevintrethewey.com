@@ -21,4 +21,4 @@ With collaborative methods of producing code, knowledge is combined, created and
 These factors combine and compound, with the outcome that over time a team that is collaborating effectively will significantly outperform a group of people that is working in an isolated, divide-and-conquer approach.
 
 [pair]: http://www.extremeprogramming.org/rules/pair.html
-[mob]: https://leanpub.com/GettingStartedWithMobProgramming
+[mob]: https://leanpub.com/u/MarkPearlCoZa

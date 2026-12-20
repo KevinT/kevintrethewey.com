@@ -18,5 +18,5 @@ In this episode of [Agile For Humans][afh] we discussed:
 <iframe width="560" height="315" src="https://www.youtube.com/embed/avNRtPVMeUo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <br>
 
-[afh]: https://ryanripley.com/afh-090-walking-the-spine-model/
+[afh]: https://spinemodel.info/agile-for-humans.html
 [model]: http://spinemodel.info
