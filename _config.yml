@@ -252,6 +252,9 @@ exclude:
   - package-lock.json.backup
   - package.json.backup
   - readme.md
+  - CLAUDE.md
+  - AGENTS.md
+  - .githooks
   - webpack.config.js
   - "*.gemspec"
   - _js
