@@ -12,6 +12,19 @@ I use these as thought experiments, and as markers to come back to and see if an
 
 *@ me on [@kevintrethewey](https://x.com/KevinTrethewey) to interact with me or my ideas directly...*
 
+|2026|
+|----|
+|Contextbase > Codebase. With agents you can go from context to code fairly fluidly. It's very hard to go from code to context.[[↪]](https://www.linkedin.com/posts/kevint_contextbase-codebase-activity-7439296816707198976-eHYK){:target="_blank"}|
+|If it can be generated, it is not evidence.[[↪]](/blog/professional/2026-02-13-when-symbols-become-cheap/)|
+|The winners in applying AI will be the organisations optimising to help humans make smarter decisions faster. They will out-compete those trying to replace human jobs with artificial constructs.[[↪]](https://www.linkedin.com/posts/kevint_if-you-want-to-back-the-winners-in-applying-activity-7461315990727876608-_-CR){:target="_blank"}|
+|Hypothesis: Power ∝ Options × Resources × Trust. Agency is greatest when the three are in balance.|
+|The rate of change in organisations is mostly not constrained by how fast software can be shipped. It is constrained by trust, alignment and influence.[[↪]](/blog/professional/2026-11-30-lower-floor-higher-ceiling/)|
+|The constraint on an organisation was never how much knowledge it could generate. It was how much it could absorb and apply.[[↪]](/blog/professional/2026-12-20-pets-or-generalists/)|
+|If everybody has AI, nobody is faster relative to anybody else. The whole field has just sped up.[[↪]](/blog/professional/2026-12-20-pets-or-generalists/)|
+|If you find yourself with outputs you cannot account for, you're becoming the pet.[[↪]](/blog/professional/2026-12-20-pets-or-generalists/)|
+|If the AI can do the specialising, I can be a generalist.[[↪]](/blog/professional/2026-12-20-pets-or-generalists/)|
+{:.stretch-table}
+
 |2021|
 |----|
 Hypothesis: When scaling, “time” is the vector most easily forgotten and most dangerous to ignore.[[↪]](https://twitter.com/KevinTrethewey/status/1384791653618180097){:target="_blank"}|
