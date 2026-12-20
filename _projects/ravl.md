@@ -25,7 +25,7 @@ links:
 
 The idea I'm currently building it around is that a loop breaks a big problem into smaller problems, never into the steps of a big solution. Each smaller problem is a loop of its own, with a result that is useful by itself, and they are solved in the order of what they teach.
 
-This is the second version. The first, [RavlGPT][ravlgpt], grew to about 30,000 lines of framework code in 2025 and taught me a lot about what doesn't work. I started again from the concepts in September 2026 and ported none of the code. I've written up [what I learned and why I rewrote it](/blog/professional/2026-12-20-ravl-what-i-learned-and-why-i-rewrote-it/).
+This is the second version. The first, [RavlGPT][ravlgpt], grew to about 30,000 lines of framework code in 2025 and didn't work the way I hoped, so in September 2026 I started again from scratch. I've written about [why I rewrote it, and what I learned](/blog/professional/2026-12-20-why-i-rewrote-ravl/).
 
 I first wrote about the underlying idea in [Agents, Paradigms and Strange Loops][agents-post].
 
