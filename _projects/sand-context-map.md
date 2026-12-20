@@ -6,8 +6,8 @@ date: 12 Mar 2026
 screenshot:
   src: /assets/img/projects/sand-context-map@0,5x.jpg
   srcset:
-    550w: /assets/img/projects/sand-context-map.jpg
-    480w: /assets/img/projects/sand-context-map@0,5x.jpg
+    1200w: /assets/img/projects/sand-context-map.jpg
+    600w: /assets/img/projects/sand-context-map@0,5x.jpg
 caption: A shared map of how Sand works, owned by the company and kept current by the people who do the work.
 description: >
   The Sand Context Map is Sand Technologies' shared map of how the company works. Everyone's agents work from it, it doesn't depend on any one model vendor, and anyone in the company can improve it by saying what should change in plain English.
