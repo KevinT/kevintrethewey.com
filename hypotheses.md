@@ -25,6 +25,19 @@ I use these as thought experiments, and as markers to come back to and see if an
 |If the AI can do the specialising, I can be a generalist.[[↪]](/blog/professional/2026-12-20-pets-or-generalists/)|
 {:.stretch-table}
 
+|2025|
+|----|
+|Deep understanding of value flow, and how to design for it, will differentiate the companies that surf the coming tide of agentic AI from those that sink.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7308802951412641792){:target="_blank"}|
+|If you introduce autonomous agents into brittle, siloed org structures, you'll get fragmented, brittle AI usage.[[↪]](/blog/professional/2025-03-21-2-agentic-ai-challenges-to-traditional-org-design/)|
+|Agents need intent, scope and constraints to act meaningfully. Humans do too.[[↪]](/blog/professional/2025-03-21-2-agentic-ai-challenges-to-traditional-org-design/)|
+|If you're a software engineering leader too busy to explore agentic AI tooling, you need to shift your priorities quickly. The bus is leaving.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7311011829223202817){:target="_blank"}|
+|I'm not convinced product-market fit applies to digital intelligence systems. Each one is unique. They have to be grown and developed in context, not rented out.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7388835447994482688){:target="_blank"}|
+|Vibe coding gives you a running solution, not a working solution. The gap between those cannot be closed using vibe coding.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7389988302466060289){:target="_blank"}|
+|The digital intelligence paradox: the more generally intelligent the AI, the more context and expertise required to use it.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7393748562922090496){:target="_blank"}|
+|You can only teach your logic, you can't teach your intuition.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7395062981966884865){:target="_blank"}|
+|If you incentivise your experts to prevent errors in the system, you're actively preventing the development of future experts. Make the system safe-to-fail, not failure-proof.[[↪]](https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7395062981966884865){:target="_blank"}|
+{:.stretch-table}
+
 |2021|
 |----|
 Hypothesis: When scaling, “time” is the vector most easily forgotten and most dangerous to ignore.[[↪]](https://twitter.com/KevinTrethewey/status/1384791653618180097){:target="_blank"}|
