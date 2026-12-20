@@ -2,7 +2,7 @@
 layout: project
 title: Sand Context Map
 subject: organisations
-date: 12 Mar 2026
+date: 18 Dec 2026
 screenshot:
   src: /assets/img/projects/sand-context-map@0,5x.jpg
   srcset:
