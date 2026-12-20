@@ -5,10 +5,12 @@ title: >
 tags: [ai, agentic-ai, software-development]
 comments: true
 description: >
-  The first version of my agent loop library didn't work the way I hoped, so I started again from scratch. These are the lessons I took with me.
+  The first version of my agent loop library taught me a lot, but a lot of the functionality became available in general purpose agents, so I started again from scratch. These are the lessons I took with me.
 ---
 
-Through 2025 I built [RavlGPT](https://github.com/KevinT/RavlGPT), the first version of [RAVL](/projects/ravl/) - my library for loops that run, check their own result, and learn something for the next run. It didn't work the way I hoped, and in September 2026 I started again from scratch.
+Through 2025 I built [RavlGPT](https://github.com/KevinT/RavlGPT) in my spare time, as a learning and exploration project. The first version of [RAVL](/projects/ravl/) - my library for loops that run, check their own result, and learn something for the next run. It taught me a lot, and was already practically useful for things like self-healing data ingestion nodes. But it had also become quite complex, and many of the use cases can now be better satisfied using tool-using agent capabilities like hermes or openclaw. 
+
+But these agent capabilities still lack some of the emergent behaviours I could get in RAVL, so in September 2026 I started again from scratch.
 
 I've learned more from that first version not working than from most of what I've built with agents, so this is me writing it down, as a marker for myself and in case it helps anyone building something similar.
 
@@ -20,13 +22,15 @@ It grew to about 30,000 lines, and a lot of that code was there to work around t
 
 ## What happened when I used it
 
-I used it for a few months in late 2025 and wrote 66 loops. Only about 16 were ever run, and most of those only once. Looking back at the runs:
+I used it for a few months in late 2025 and wrote many loops, including some in a work context, but never in a fully production system:
 
-- **Pass rates never settled.** Three of the loops that ran five or more times scored `0, .6, .5, 1, .6, 0`, then `0, 1, 1, 0, 0, 0, 1`, then `1, 0, 0, .3, 1`. Because the code was regenerated after every failure, a loop that passed one day could fail the next.
-- **The model was marking its own homework.** It wrote the criteria from my intent, the number of criteria changed from run to run, and then it judged them. When the generated code didn't run at all, every criterion was marked as failed with "cannot verify", which looks exactly like a real failure.
+- **Undesirable degredation.** Because code was regenerated after a failure, a loop rewrite might pass meet it's criteria but not as well as the previously passing loop.
+- **The model was marking its own homework.** It wrote the criteria from my intent, the number of criteria changed from run to run, and then it judged them. 
 - **A lot of the failures were the framework's own.** For example, generated code reaching for a library that wasn't on the allowed list.
-- **The loops wrote questions for me,** and most of them were never answered.
-- **It wrote lessons down and then ignored them.** Its own health check found an execution learning that was recorded after a failure and then ignored by the code generation seven times in a row.
+- **The loops wrote questions for me,** and most of them were never answered - the system wasn't able to help itself.
+- **It wrote lessons down and then ignored them.** Its own health check would find an execution learning after a failure and then ignore it in the next  code generation.
+
+Many of these problems could simply go away if a loop was able to delegate some of the work to modern agentic capabilities, rather than use bare LLM calls only.  
 
 ## Why I started again instead of refactoring
 
@@ -72,7 +76,14 @@ That leaves a tension I haven't resolved yet. I moved to short, plain-language i
 
 **Keep the core small.** Most of the code I threw away was working around the limits of the models at the time, and those limits kept moving. Anything a capable model can do at run time from a clear contract doesn't belong in the framework, and every feature has to be justified by a loop someone actually runs.
 
-**Stay in the design yourself.** I wrote these rules for myself while building the first version, and they still hold: when a loop doesn't converge, get it working in code and then generalise it back; keep a simple system working and improve it in small steps; work backwards from a real problem, not from capabilities that "will definitely be useful"; and read the designs yourself even when you're confident the agent is heading the right way, otherwise it will get there without you.
+**Stay in the design yourself.** I wrote these rules for myself while building the first version, and they still hold: 
+
+1. When a loop doesn't converge, get a more specific version working and then generalise it back
+2. Keep a simple system working and improve it in small steps
+3. Work backwards from a real problem, not from capabilities that "will definitely be useful"
+4. Read the designs yourself even when you're confident the agent is heading the right way, otherwise it will get there without you.
+
+These are rules I recommend you generalise and apply in any agentic development work.
 
 ## Where it is now
 
