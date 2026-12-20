@@ -8,6 +8,8 @@ description: >
   Why I think every organisation should own a shared map of how it works, independent of any AI vendor and kept current by its own people.
 ---
 
+![A smooth dark stone resting in raked sand, with ripples spreading out around it](/assets/img/blog/context-map.jpg)
+
 For most of this year I've been building a shared context map for [Sand Technologies](https://www.sandtech.com/). It holds how the company works - functions and teams, industries and clients, practices, the mental models we use to make decisions - along with pointers to where the actual work lives. Everyone at Sand can use it from their AI tools, and anyone can improve it by saying in plain English what should change.
 
 I've written it up as a project page: [Sand Context Map](/projects/sand-context-map/).
