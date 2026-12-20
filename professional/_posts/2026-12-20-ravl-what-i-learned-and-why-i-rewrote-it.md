@@ -1,13 +1,15 @@
 ---
-layout: page
-title: "RAVL: what I learned, and why I rewrote it"
-permalink: /projects/ravl/learnings/
+layout: post
+title: >
+  RAVL: what I learned, and why I rewrote it
+tags: [ai, agentic-ai, software-development]
+comments: true
 description: >
-  What the first version of RAVL got wrong, why I started again rather than refactoring, and the lessons about verification, learning and acting under uncertainty that carry over to anyone building agent loops.
-sitemap: true
+  What the first version of my agent loop library got wrong, why I started again rather than refactoring, and the lessons about verification, learning and acting under uncertainty that carry over to anyone building agent loops.
 ---
 
-[RAVL](/projects/ravl/) is my library for loops that run once, check their own result and leave guidance for their next run. This is the second version. The first, [RavlGPT](https://github.com/KevinT/RavlGPT), was built through 2025. Most of what I know about making loops like this work came from watching that first version not work, so I've tried to set it down in a form that's useful to anyone building something similar.
+
+[RAVL](/projects/ravl/) is my library for loops that run once, check their own result and leave guidance for their next run. What's on GitHub now is the second version. The first, [RavlGPT](https://github.com/KevinT/RavlGPT), was built through 2025. Most of what I know about making loops like this work came from watching that first version not work, so I've tried to set it down in a form that's useful to anyone building something similar.
 
 ## What the first version did
 
@@ -17,7 +19,7 @@ It grew to about 30,000 lines. A lot of that code existed to compensate for the 
 
 ## What happened when I used it
 
-I used it on a real project for a few months in late 2025. I wrote 66 loops. About 16 were ever run, most of them once.
+I used it for a few months in late 2025 and wrote 66 loops. About 16 were ever run, most of them once.
 
 - **Pass rates never settled.** Three of the loops that ran five or more times scored `0, .6, .5, 1, .6, 0`, then `0, 1, 1, 0, 0, 0, 1`, then `1, 0, 0, .3, 1`. Because code was regenerated after a failure, a loop that had passed could fail on the very next run.
 - **The model marked its own homework.** It wrote the criteria from the intent, the number of criteria changed between runs of the same loop, and it was also the judge. When generated code didn't run at all, every criterion was marked failed as "cannot verify", which looks the same as a real failure.
