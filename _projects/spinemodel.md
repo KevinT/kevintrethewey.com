@@ -40,6 +40,12 @@ The Spine Model is an extension of [Kent Beck's][beck] framing of [eXtreme Progr
 
 Documentation of the model is published on [SpineModel.info][model], providing a explanation and information on how it can be applied. There is also a wiki-style catalog of items at the five different spine levels.
 
+I've written and talked about it over the years:
+
+- [Agile2015 talk: Spine Model, a systemic approach to effective leadership](/blog/professional/2015-08-01-agile2015/)
+- [Agile for Humans ep90: Walking the Spine Model](/blog/professional/2018-04-19-agileforhumans/)
+- [Using the Spine Model to guide your learning](/blog/professional/2019-05-25-usingspinetolearn/)
+
 
 [beck]: https://en.wikipedia.org/wiki/Kent_Beck
 [xp]: http://www.extremeprogramming.org/
