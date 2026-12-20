@@ -15,7 +15,7 @@ description: >
 
 Out of the box, the LLM tools and agents people use have no context about the company they're being used in. So each person re-explains who owns what, what we do for a client and where the latest deck lives, and still gets output that could have come from any company. Across every person and every tool, that adds up to a lot of repeated effort for generic results.
 
-The Sand Context Map is how I've approached that problem at [Sand Technologies](https://www.sandtech.com/). It is one shared map of how the company works: its functions and teams, industries and clients, people, practices, the mental models we use to make decisions, and pointers to where the actual work lives in Drive, Notion, ClickUp and GitHub. People and agents use the same map, so there is one version of the context for both.
+The Sand Context Map is how I've approached that problem at [Sand Technologies](https://www.sandtech.com/). It is a map of how the company works, not a filing cabinet. It describes the parts of the company and how they relate to each other - functions and teams, industries and clients, people, practices and the mental models we use to make decisions - and points to where the actual work lives in Drive, Notion, ClickUp and GitHub. People and agents use the same map, so there is one version of the context for both.
 
 Everyone at Sand has it available in Claude, with nothing to install, and so far it has given us things like...
 
@@ -25,11 +25,17 @@ Everyone at Sand has it available in Claude, with nothing to install, and so far
 - **Visible gaps.** When the map has no answer, or the answer can't be verified, the response says so and the gap is logged for the right owner to fill.
 - **The reasoning behind decisions.** Decisions are recorded with their reasoning, so they can be revisited later without starting the argument again.
 
+## A map, not a filing cabinet
+
+The map holds structure, relationships, purpose, ownership, reasoning and pointers. The documents, decks and plans themselves stay in the systems they were made in, with their own permissions. That keeps the map small enough for people to keep current, stops it turning into another wiki that slowly goes stale, and means it is never a way around those permissions. Like any map, it is only useful while it matches the territory, which is why the way it is kept current matters as much as what is in it.
+
+It is organised along the three axes I wrote about in [Time, Truth, and Ontology](/blog/professional/2026-03-05-optimal-strategy-recording-sharing-information/): what happened, what is currently true, and how the concepts relate to each other.
+
 ## Vendor neutral
 
 The map is plain text and structured files in a git repository that Sand owns. Today people use it through Claude, as a plugin everyone has (and another for developers), but nothing in the map depends on Claude. Any agent, model or tool that can read files can work from it, and each new way of using it is a thin layer over the same map.
 
-Every agent vendor now offers a place to keep your company's knowledge - projects, memories, knowledge bases, workspaces. Each one is convenient, and each one puts your organisation's understanding of itself inside a product you rent. When a better model or a better price comes along (and it will), you either rebuild that understanding from scratch or you stay where you are. Keeping the context in the company's own repository means the model is a component you can swap, and the context keeps its value whichever model reads it.
+Every agent vendor now offers a place to keep your company's knowledge - projects, memories, knowledge bases, workspaces. Each one is convenient, and each one puts your organisation's understanding of itself inside a product you rent. When a better model or a better price comes along (and it will), you either rebuild that understanding from scratch or you stay where you are. Keeping the map in the company's own repository means the model is a component you can swap, and the map keeps its value whichever model reads it.
 
 ## Crowdsourced
 
@@ -39,12 +45,6 @@ No central team can keep a map of a few hundred people's work current. The peopl
 - **Curators** (people working with agents) apply each suggestion to the current map, and ask the contributor a plain question if something has changed in the meantime.
 - **Developers change it directly**, through the same kind of review as code.
 - **Every part of the map has an owner**, and automated checks run on every change, so contributions from many hands (and many agents) stay consistent with each other.
-
-## Pointers to where the work lives
-
-The map holds structure, purpose, ownership, reasoning and pointers. The documents themselves stay in the systems they were made in, with their own permissions. That keeps the map from turning into another wiki that slowly goes stale, and it is never a way around those permissions.
-
-It is organised along the three axes I wrote about in [Time, Truth, and Ontology](/blog/professional/2026-03-05-optimal-strategy-recording-sharing-information/): what happened, what is currently true, and how the concepts relate to each other.
 
 ## Personal and team maps
 
